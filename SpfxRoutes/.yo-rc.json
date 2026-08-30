@@ -1,0 +1,21 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": false,
+    "nodeVersion": "18.20.8",
+    "sdksVersions": {
+      "@microsoft/microsoft-graph-client": "3.0.2",
+      "@microsoft/teams-js": "2.24.0"
+    },
+    "version": "1.20.0",
+    "libraryName": "react-routes",
+    "libraryId": "a24ff444-ed07-48d9-a857-8f87971f642c",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "ReactRoutes",
+    "solutionShortDescription": "ReactRoutes description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}

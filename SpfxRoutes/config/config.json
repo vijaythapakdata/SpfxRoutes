@@ -1,0 +1,27 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "react-routes-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/reactRoutes/ReactRoutesWebPart.js",
+          "manifest": "./src/webparts/reactRoutes/ReactRoutesWebPart.manifest.json"
+        }
+      ]
+    },
+    "redux-demo-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/reduxDemo/ReduxDemoWebPart.js",
+          "manifest": "./src/webparts/reduxDemo/ReduxDemoWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "ReactRoutesWebPartStrings": "lib/webparts/reactRoutes/loc/{locale}.js",
+    "ReduxDemoWebPartStrings": "lib/webparts/reduxDemo/loc/{locale}.js"
+  }
+}
